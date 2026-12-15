@@ -1,0 +1,1 @@
+[Repository](https://github.com/201flaviosilva/utilidades) · [npm](https://www.npmjs.com/package/utilidades) · [API docs](https://201flaviosilva.github.io/utilidades/) · [Issues](https://github.com/201flaviosilva/utilidades/issues) · [MIT License](https://github.com/201flaviosilva/utilidades/blob/main/LICENSE)
